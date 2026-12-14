@@ -32,7 +32,6 @@
 - 🌍 **Top 3 Globally on TryHackMe** – Ranked among the top users worldwide.
 - 🥉 **Third Place – Ideal Student**, Faculty of Engineering, Badr University in Cairo.
 - 🥇 **Ranked 1st in the Electrical Engineering Faculty** across Computer Engineering and Systems and Communication and Electronic Engineering programs.
-- 📊 **GPA: 3.88/4.00**.
 
 ---
 
