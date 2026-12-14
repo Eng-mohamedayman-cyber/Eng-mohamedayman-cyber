@@ -42,6 +42,7 @@ I document my cybersecurity learning journey through technical walkthroughs and 
 - 🐧 Linux Privilege Escalation.
 - 🤖 Mr. Robot.
 - 🔐 Linux Privilege Escalation Arena.
+- 🤖 Wonderland.
 
 These write-ups demonstrate my hands-on learning, technical documentation, and continuous development in cybersecurity.
 
@@ -122,6 +123,7 @@ These write-ups demonstrate my hands-on learning, technical documentation, and c
 - OpenVAS (Vulnerability scanning).
 - Nessus (Security assessment).
 - Metasploit Framework (Exploitation framework).
+- John the Ripper && Hashcat.
 
 ---
 
