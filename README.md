@@ -17,7 +17,6 @@
 ## 🚀 About Me
 
 - 🎓 Final-year Computer Engineering and Systems Student at Badr University in Cairo (BUC).
-- 📊 Current GPA: **3.88/4.00**.
 - 🔐 Cybersecurity & Ethical Hacking Enthusiast.
 - 🌍 Ranked among the **Top 3 globally on TryHackMe**.
 - 🐧 Strong focus on Linux & system exploitation.
